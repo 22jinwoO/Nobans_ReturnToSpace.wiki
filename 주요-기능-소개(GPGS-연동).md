@@ -92,11 +92,16 @@ public void GooglePlayFabLogin()    //구글 로그인 성공 시 플레이팹 �
 
 </details>
 
+
+<details>
+
 <summary>구글 계정 로그인 성공</summary>
 
 ![이미지](https://github.com/22jinwoO/Nobans_ReturnToSpace/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EA%B5%AC%EA%B8%80%20%EA%B3%84%EC%A0%95%20%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EC%84%B1%EA%B3%B5.jpg)
 
 </details>
+
+<details>
 
 <summary>구글 계정 로그인 후 타이틀 화면</summary>
 
