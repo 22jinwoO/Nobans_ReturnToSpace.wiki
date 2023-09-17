@@ -7,6 +7,8 @@
   - 플레이팹 로그인 실패시 GooglePlayFabRegister() 콜백함수 호출
   - 구글ID로 플레이팹 서버 자동 회원가입 후 회원가입 성공 시 GooglePlayFabLogin() 콜백함수 호출하여 다시 플레이팹 서버 로그인
 
+---
+
   ###  💻 code
 <details>
 <summary>PlayFabManager.cs - 구글 로그인 </summary>
@@ -80,6 +82,9 @@ public void GooglePlayFabLogin()    //구글 로그인 성공 시 플레이팹 �
     }
 ```
 </details>
+
+
+---
 
 
   ###  📷 View
