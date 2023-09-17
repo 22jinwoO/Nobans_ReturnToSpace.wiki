@@ -83,3 +83,23 @@ public void GooglePlayFabLogin()    //구글 로그인 성공 시 플레이팹 �
 
 
   ###  📷 View
+
+<details>
+
+<summary>구글 계정 로그인 시도</summary>
+
+![이미지](https://github.com/22jinwoO/Nobans_ReturnToSpace/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EA%B5%AC%EA%B8%80%20%EA%B3%84%EC%A0%95%20%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EC%8B%9C%EB%8F%84.jpg)
+
+</details>
+
+<summary>구글 계정 로그인 성공</summary>
+
+![이미지](https://github.com/22jinwoO/Nobans_ReturnToSpace/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EA%B5%AC%EA%B8%80%20%EA%B3%84%EC%A0%95%20%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EC%84%B1%EA%B3%B5.jpg)
+
+</details>
+
+<summary>구글 계정 로그인 후 타이틀 화면</summary>
+
+![이미지](https://github.com/22jinwoO/Nobans_ReturnToSpace/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EA%B5%AC%EA%B8%80%20%EA%B3%84%EC%A0%95%20%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EC%8B%9C%20%ED%83%80%EC%9D%B4%ED%8B%80%20%ED%99%94%EB%A9%B4.jpg)
+
+</details>
